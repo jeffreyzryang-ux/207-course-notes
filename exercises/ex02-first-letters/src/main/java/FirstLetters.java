@@ -27,7 +27,7 @@ public class FirstLetters {
     public static String firstLetters(String words) {
         String[] splited = words.split(" ");
         String result = "";
-        for(String word; splited){
+        for(String word: splited){
             result += word.charAt(0);
         }
         return result;

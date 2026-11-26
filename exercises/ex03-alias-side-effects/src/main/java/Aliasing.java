@@ -53,7 +53,7 @@ public class Aliasing {
      * @return a new array of the same length, each element increased by amount
      */
     public static int[] addCopy(int[] arr, int amount) {
-        int[] result = new int{arr.length};
+        int[] result = new int[arr.length];
 
         for(int idx = 0; idx < arr.length; idx++){
             result[idx] = arr[idx] + amount;
