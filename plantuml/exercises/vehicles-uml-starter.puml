@@ -26,4 +26,18 @@ interface Chargeable {
 '       (with their fields and methods), then add the arrows between all four
 '       types.
 
+class Vehicle{
+ - vehiclenumber: String
+}
+
+class Car{
+ - fuel(Car car): bool
+}
+
+class ElectricCar {}
+
+Vehicle <|-- Car
+Vehicle <|-- ElectricCar
+Chargeable <|.. ElectricCar
+
 @enduml
