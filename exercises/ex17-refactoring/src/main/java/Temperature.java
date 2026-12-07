@@ -51,7 +51,7 @@ public class Temperature {
    * @return a Temperature representing that value
    */
   public static Temperature fromCelsius(double celsius) {
-    return celsius * 9 / 5 + 32;
+    return new Temperature(celsius);
   }
 
   /**
@@ -62,6 +62,6 @@ public class Temperature {
    * @return a Temperature representing that value
    */
   public static Temperature fromFahrenheit(double fahrenheit) {
-    return (fahrenheit - 32) * 5 / 9;
+    return new Temperature((fahrenheit - 32) * 5 / 9);
   }
 }

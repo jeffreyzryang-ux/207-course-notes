@@ -45,7 +45,7 @@ public class Week implements Iterable<String> {
       @Override
       public String next() {
         if (!hasNext()) {
-          throw new NoSuchElementException();
+          throw new java.util.NoSuchElementException();
         }
         return days[index++];
       }

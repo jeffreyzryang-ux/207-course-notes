@@ -103,15 +103,16 @@ public class NumberTriangle {
    * @return the root value at the location indicated by path
    */
   public int retrieve(String path) {
-    if(path.isEmpty()){
+    if (path.isEmpty()) {
       return this.getRoot();
     }
-    if(path.chartAt(i) == "l"){
-      return this.left.retrievve(path.substring(1))
+    if (path.charAt(0) == 'l') {
+      return this.left.retrieve(path.substring(1));
     }
-    return this.left.retrievve(path.substring(1))
+    return this.right.retrieve(path.substring(1));
     }
 
+/**
    * Reads in the NumberTriangle structure from a file.
    *
    * You may assume that it is a valid format with a height of at least 1, so there

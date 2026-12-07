@@ -37,6 +37,7 @@ public class Box<T> {
    */
   public boolean isEmpty() {
     return this.item == null;
+  }
 
   /**
    * Returns the larger of {@code a} and {@code b}. The bound
